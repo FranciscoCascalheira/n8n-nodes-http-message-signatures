@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-http-message-signatures.httpMessageSignature",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://www.rfc-editor.org/rfc/rfc9421" }],
+		"primaryDocumentation": [{ "url": "https://www.rfc-editor.org/rfc/rfc9421" }]
+	}
+}

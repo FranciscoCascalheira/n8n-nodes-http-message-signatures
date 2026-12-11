@@ -1,0 +1,51 @@
+{
+	"name": "n8n-nodes-http-message-signatures",
+	"version": "0.1.0",
+	"description": "n8n community node that signs HTTP requests with Ed25519 per RFC 9421 (HTTP Message Signatures)",
+	"license": "MIT",
+	"keywords": [
+		"n8n-community-node-package",
+		"http-message-signatures",
+		"rfc9421",
+		"ed25519",
+		"web-bot-auth"
+	],
+	"author": {
+		"name": "Francisco Cascalheira",
+		"url": "https://franciscocascalheira.com"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "npm run build && node --test test/*.test.mjs"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/HttpMessageSignatureApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/HttpMessageSignature/HttpMessageSignature.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	},
+	"homepage": "https://github.com/FranciscoCascalheira/n8n-nodes-http-message-signatures",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/FranciscoCascalheira/n8n-nodes-http-message-signatures.git"
+	}
+}
